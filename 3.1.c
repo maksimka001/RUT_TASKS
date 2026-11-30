@@ -83,7 +83,7 @@ double getValue(const char* message)
 
 void checkStep(const double step)
 {
-    if (step <= 0)
+    if (step <= DBL_EPSILON)
     {
         printf("Error, step have to be positive");
         exit(1);
