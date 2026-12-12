@@ -2,6 +2,7 @@
 #include <stdlib.h>
 #include <math.h>
 #include <stdbool.h>
+#include <float.h>
 
 /**
  * @brief считывает с клавиатуры значение с плавающей точкой
