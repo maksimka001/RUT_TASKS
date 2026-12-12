@@ -50,8 +50,9 @@ int main()
     checkStep(step);
     checkSegment(xbegin, xend);
 
-    for (double x = xbegin; x < xend + step / 2; x += step)
+    for (size_t i = 0; xbegin + i * step <= xend + DBL_EPSILON * 10; i++)
     {
+        double x = xbegin + i * step;
         if (isOOF(x))
         {
             printf("x = %lf, y = %lf\n", x, getY(x));
